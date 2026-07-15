@@ -299,15 +299,7 @@
 
 ---
 
-# 🐍 SNAKE ANIMATION
 
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Rahul191975/Rahul191975/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
 
 # 🎯 CURRENT QUEST
 
