@@ -14,7 +14,165 @@
 
 ---
 
-v
+<!-- ===================== PLAYER PROFILE ===================== -->
+
+<h1 align="center">🎮 PLAYER PROFILE</h1>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&duration=2200&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Loading+Player...;Authenticating...;Initializing+Skills...;Mission+Ready+🚀;Welcome+Commander!" />
+</p>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🎖️%20LEVEL-21+-blueviolet?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/⚡%20XP-8750/10000-00E5FF?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/❤️%20HEALTH-100%25-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/🔥%20STATUS-ONLINE-brightgreen?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🧑‍💻 Character Information
+
+| 🎮 Attribute | ⚡ Value |
+|-------------|----------|
+| 👤 **Player** | Rahul Kumar |
+| 🎓 **Class** | BCA Student |
+| 🌍 **Server** | India 🇮🇳 |
+| 💼 **Role** | Python Developer |
+| 🤖 **Specialization** | AI • Data Analytics • Full Stack |
+| 🏆 **Rank** | Hackathon Builder |
+| ⚔️ **Main Weapon** | Python 🐍 |
+| 🛡️ **Secondary Weapon** | React ⚛️ |
+| 🎯 **Ultimate Skill** | AI Automation |
+| ❤️ **Status** | Coding Every Day |
+
+---
+
+# ⚔️ CHARACTER STATS
+
+```text
+🐍 Python               ████████████████████ 95%
+
+🤖 Artificial Intelligence ███████████████░░ 80%
+
+📊 Data Analytics       ███████████████░░ 82%
+
+🌐 Web Development      █████████████████░ 88%
+
+⚛ React.js             ██████████████░░░░ 75%
+
+🟢 Node.js             █████████████░░░░░ 72%
+
+🗄 MySQL               ███████████████░░░ 80%
+
+📈 Excel               █████████████████░ 90%
+
+🚀 Problem Solving      █████████████████░ 86%
+
+🧠 Learning Speed       ████████████████████ 100%
+```
+
+---
+
+# 🏅 ACHIEVEMENTS
+
+🏆 Top Hackathon Finalist
+
+🚀 AI Project Builder
+
+💻 20+ Personal Projects
+
+📚 Continuous Learner
+
+🤖 AI Enthusiast
+
+🌟 Open Source Learner
+
+---
+
+# 🎯 CURRENT QUESTS
+
+```diff
++ Build Powerful AI Applications
++ Master Data Analytics
++ Learn Machine Learning
++ Contribute to Open Source
++ Win National Hackathons
++ Become Full Stack AI Engineer
+```
+
+---
+
+# 🎒 INVENTORY
+
+🖥️ VS Code
+
+🐍 Python
+
+⚛ React
+
+🌐 HTML
+
+🎨 CSS
+
+⚡ JavaScript
+
+🟢 Node.js
+
+🍃 MongoDB
+
+🗄 MySQL
+
+📊 Excel
+
+🐼 Pandas
+
+🔢 NumPy
+
+☁️ Vercel
+
+🚀 Render
+
+🐙 GitHub
+
+---
+
+<div align="center">
+
+## ⚡ PLAYER STATUS
+
+```text
+██████████████████████████████████
+
+🟢 ONLINE
+
+⚡ BUILDING PROJECTS
+
+🤖 LEARNING AI
+
+🚀 GRINDING XP
+
+🎮 MISSION ACTIVE
+
+██████████████████████████████████
+```
+
+</div>
+
+---
+
+<p align="center">
+
+### 🎮 "Eat • Sleep • Code • Repeat"
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=700&lines=Code+%F0%9F%92%BB;Build+%F0%9F%9A%80;Learn+%F0%9F%A7%A0;Repeat+%E2%99%BE"/>
+
+</p>
 ---
 
 # 👨‍💻 About Me
