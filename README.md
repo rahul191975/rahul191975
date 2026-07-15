@@ -1,40 +1,67 @@
-<!-- ===================== HERO BANNER ===================== -->
+<!-- ========================= -->
+<!--      GAMING HERO          -->
+<!-- ========================= -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&customColorList=12,20,24,30&text=Rahul%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=BCA%20Student%20|%20Python%20Developer%20|%20AI%20Enthusiast%20|%20Full%20Stack%20Developer&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=gradient&customColorList=6,11,20,24,30&text=RAHUL%20KUMAR&fontSize=60&fontColor=ffffff&animation=twinkling&desc=Python%20Developer%20⚡%20AI%20Enthusiast%20⚡%20Data%20Analytics%20⚡%20Full%20Stack%20Developer&descAlignY=60"/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+👋,+I'm+Rahul+Kumar;Python+Developer;AI+Enthusiast;Full+Stack+Developer;Hackathon+Builder;Always+Learning+New+Things+🚀"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=30&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=🎮+Welcome+to+my+GitHub;⚡+Python+Developer;🤖+AI+Enthusiast;📊+Data+Analytics;🌐+Full+Stack+Developer;🏆+Hackathon+Builder;🚀+Always+Learning"/>
+
 </p>
 
 ---
 
-# 💫 About Me
+# 🎮 PLAYER PROFILE
 
-🎓 BCA Student passionate about building AI-powered applications.
+```yaml
+Player: Rahul Kumar
 
-💻 I love developing projects using **Python, JavaScript, React, Node.js and AI APIs**.
+Class: BCA Student
 
-🚀 Currently learning
+Role:
+  - Python Developer
+  - AI Enthusiast
+  - Data Analytics
+  - Full Stack Developer
 
-- Advanced Python
-- AI & Machine Learning
-- React.js
+Level: 21+
+
+Current Mission:
+  Build AI-powered Applications
+```
+
+---
+
+# 👨‍💻 About Me
+
+🎓 BCA Student passionate about AI and Software Development.
+
+💻 Love building projects using
+
+- Python
+- React
+- JavaScript
+- AI APIs
 - Node.js
-- MySQL
-- Data Structures & Algorithms
 
-💡 I enjoy participating in Hackathons and building real-world software that solves practical problems.
+📈 Interested in
+
+- Artificial Intelligence
+- Data Analytics
+- Automation
+- Open Source
 
 ---
 
-# 🌐 Connect With Me
+# 🌐 Connect
 
 <p align="center">
 
 <a href="mailto:rahulkr191975@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
 </a>
 
 <a href="https://linkedin.com/in/rahul-kumar-8010a7328">
@@ -49,87 +76,90 @@
 
 ---
 
-# 💻 Tech Stack
+# ⚔️ TECH ARSENAL
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode,vercel,linux,figma&perline=8"/>
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode,linux,vercel&perline=8"/>
 
 </p>
 
 ---
 
-# 🚀 Featured Projects
+# 📊 DATA ANALYTICS
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel"/>
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
+
+<img src="https://img.shields.io/badge/Data_Analysis-blue?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Data_Cleaning-orange?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Data_Visualization-green?style=for-the-badge"/>
+
+</p>
+
+---
+
+# 🚀 FEATURED PROJECTS
 
 ## 🩺 Vita Nova AI
 
-AI-powered Healthcare Assistant
-
-✔ Medicine Label Scanner
-
-✔ OCR Text Recognition
-
-✔ Medical Report Analyzer
-
-✔ AI Diet Planner
-
-✔ AI Chatbot
-
-**Tech Stack**
-
-Python • React • Node.js • Gemini API • OCR
+- Medicine Scanner
+- OCR
+- AI Report Analysis
+- AI Chatbot
+- Diet Planner
 
 ---
 
 ## 🎫 Event Management System
 
-✔ QR Ticket Check-in
-
-✔ Ticket Booking
-
-✔ Analytics Dashboard
-
-✔ Admin Panel
-
-✔ Payment Integration
-
-**Tech Stack**
-
-React • Express • MongoDB
+- QR Ticket
+- Analytics Dashboard
+- Payment Gateway
+- Admin Panel
 
 ---
 
-# 📊 GitHub Statistics
+# 🏆 GITHUB TROPHIES
+
+![](https://github-profile-trophy.vercel.app/?username=Rahul191975&theme=radical&no-frame=true&row=1&column=7)
+
+---
+
+# 📈 GITHUB STATS
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rahul191975&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rahul191975&show_icons=true&theme=radical&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul191975&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul191975&theme=radical&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul191975&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul191975&layout=compact&theme=radical&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📈 GitHub Activity Graph
+# 📊 CONTRIBUTION GRAPH
 
-[![Rahul's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Rahul191975&theme=tokyo-night)](https://github.com/Rahul191975)
-
----
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Rahul191975&theme=algolia&no-frame=true&row=1&column=7)
+[![Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rahul191975&theme=github-compact)]
 
 ---
 
-# 🐍 Contribution Snake
+# 🐍 SNAKE ANIMATION
 
 <p align="center">
 
@@ -139,35 +169,76 @@ React • Express • MongoDB
 
 ---
 
-# 📚 Currently Learning
+# 🎯 CURRENT QUEST
 
-- 🤖 Artificial Intelligence
-- 🐍 Advanced Python
-- ⚛ React.js
-- ☁ Cloud Computing
-- 📊 Data Analysis
-- 🧠 Machine Learning
+✔ Master Python
 
----
+✔ Become AI Engineer
 
-# 🎯 Goals for 2026
+✔ Learn Data Science
 
-✅ Build 20+ Projects
+✔ Build 50 Projects
 
-✅ Master Python
+✔ Win Hackathons
 
-✅ Learn AI & ML
-
-✅ Win National Hackathons
-
-✅ Contribute to Open Source
-
-✅ Crack Software Internship
+✔ Open Source Contributor
 
 ---
 
-# 💡 Dev Quote
+# 🌱 CURRENTLY LEARNING
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+🤖 AI
+
+📊 Data Analytics
+
+⚛ React
+
+🐍 Python
+
+☁ Cloud
+
+🧠 Machine Learning
 
 ---
+
+# 💡 DEV QUOTE
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
+
+# 👀 PROFILE VISITORS
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Rahul191975&style=for-the-badge&color=blue"/>
+
+</p>
+
+---
+
+# 🎮 GAME STATUS
+
+```
+
+███████████████████████ 100%
+
+Python ████████████
+
+AI ███████████
+
+React █████████
+
+Data Analytics ████████
+
+Learning ███████████████
+
+```
+
+---
+
+<p align="center">
+
+## ⚡ "Eat • Sleep • Code • Repeat"
+
+</p>
