@@ -14,25 +14,7 @@
 
 ---
 
-# 🎮 PLAYER PROFILE
-
-```yaml
-Player: Rahul Kumar
-
-Class: BCA Student
-
-Role:
-  - Python Developer
-  - AI Enthusiast
-  - Data Analytics
-  - Full Stack Developer
-
-Level: 21+
-
-Current Mission:
-  Build AI-powered Applications
-```
-
+v
 ---
 
 # 👨‍💻 About Me
