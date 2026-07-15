@@ -171,19 +171,3 @@ React • Express • MongoDB
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ---
-
-# 📊 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Rahul191975&style=for-the-badge&color=blue"/>
-
-</p>
-
----
-
-<h3 align="center">
-
-⭐ From <a href="https://github.com/Rahul191975">Rahul Kumar</a>
-
-</h3>
